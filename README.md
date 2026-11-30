@@ -12,24 +12,21 @@ Discord bot (and as a command-line app for local testing).
 ## Example
 
 ```text
-> Roster de Vitality ?
-Roster de **Team Vitality** :
-- Top : Naak Nako
-- Jungle : Lyncas
-- Mid : FIESTA
-- Mid : Humanoid
-- Bot : Carzzy
-- Support : Fleshy
-
-Le roster peut inclure des remplaçants ou des joueurs inactifs.
-[claude-haiku-4-5-20251001 · 2 calls · 4,039 in / 139 out tokens · ≈ $0.0047]
+> Roster de KC ?
+Roster de **Karmine Corp** :
+- Top: Canna
+- Jungle: SkewMond
+- Mid: kyeahoo
+- Bot: Caliste
+- Support: Busio
+[claude-haiku-4-5-20251001 · 2 calls · 4,730 in / 108 out tokens · ≈ $0.0053]
 
 > What were KC's last 3 results?
 Last results of **Karmine Corp**:
 - 06/11: ❌ 1-3 vs T1 (Worlds, Quarterfinals)
 - 31/10: ✅ 2-0 vs Movistar KOI (Worlds, Swiss)
 - 29/10: ✅ 2-0 vs CTBC Flying Oyster (Worlds, Swiss)
-[claude-haiku-4-5-20251001 · 2 calls · 4,046 in / 177 out tokens · ≈ $0.0049]
+[claude-haiku-4-5-20251001 · 2 calls · 4,679 in / 177 out tokens · ≈ $0.0056]
 ```
 
 Real output, with data from November 2026. The line in brackets is the usage report
